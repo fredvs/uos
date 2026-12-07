@@ -11217,7 +11217,7 @@ begin
  {$endif}
 
          if xmp_play_buffer (StreamIn[x].Data.HandleSt,
-            @StreamIn[x].Data.Buffer[0], StreamIn[x].Data.Wantframes * StreamIn[x].Data.channels , 0) < 0 then
+            @StreamIn[x].Data.Buffer[0], StreamIn[x].Data.Wantframes * StreamIn[x].Data.channels , 1) < 0 then
            StreamIn[x].Data.outframes := 0
          else
            begin
